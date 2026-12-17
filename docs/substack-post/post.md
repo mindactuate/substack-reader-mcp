@@ -1,6 +1,6 @@
-# I let my AI read my newsletters, so I only see what actually happened
+# Substack MCP: I built an AI summarizer for my newsletters
 
-_How I built an open-source connector that turns 36 Substacks into one honest weekly briefing, and how you can run your own in 15 minutes_
+_Open source, works with Claude and ChatGPT, and turns 36 Substack subscriptions into one weekly news briefing with sources. Your own in 15 minutes._
 
 ---
 
