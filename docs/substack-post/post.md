@@ -30,7 +30,7 @@ So I built the missing piece.
 
 ## What it looks like
 
-Here is the top of the briefing it produced this morning, from the 64 Substack posts that arrived in the last seven days:
+Here is the start of the briefing it produced this morning, from the 64 Substack posts that arrived in the last seven days:
 
 > **Substack Briefing · 10–17 Dec 2026**
 >
@@ -41,6 +41,16 @@ Here is the top of the briefing it produced this morning, from the 64 Substack p
 > - California introduced SB 27, a bill that could let the state limit how fast frontier AI capabilities advance, and it is already reshaping the federal debate.
 > - Anthropic's updated risk report says it can no longer confidently call the risk from automated AI R&D "low", and that it could not reliably detect a rogue internal deployment of its newest model.
 > - OpenAI released GPT-6.3 Astra; its system card keeps cybersecurity at "Critical" and shows exploit benchmarks jumping from 60% to 90%.
+>
+> **AI Policy & Regulation**
+>
+> **California introduces SB 27, which would let the state pace frontier AI development**
+>
+> _reported 10 Dec · several sources · [Transformer](https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta), [Don't Worry About the Vase](https://thezvi.substack.com/p/ai-198-introduction-to-cryptography)_
+>
+> Four AI bills were introduced in California, including AB 1, an extension of SB 53, and SB 27 by state Sen. Josh Becker. SB 27 would cap the share of compute AI companies spend on AI R&D and allow the state to "limit the level or rate of advancement of frontier model capabilities", and it is backed by the California DOJ.
+>
+> **→** A state law stronger than anything Congress could pass makes a federal deal that preempts state AI laws much harder.
 
 **The full briefing, with all 19 items, is at the end of this post.** Scroll down if you want to see what a whole week looks like.
 
